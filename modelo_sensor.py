@@ -1,3 +1,15 @@
+from datetime import datetime
+
+class LecturaSensor:
+    ...
+    def convertir_a_diccionario(self):
+        return {
+            "identificador_lote": self.identificador_lote,
+            "temperatura": self.valor_temperatura,
+            "humedad": self.valor_humedad,
+            "estado": self.estado_conservacion,
+            "marca_tiempo": datetime.now().isoformat()
+        }
 class LecturaSensor:
     def __init__(self, identificador_lote, valor_temperatura, valor_humedad):
         self.identificador_lote = str(identificador_lote)
